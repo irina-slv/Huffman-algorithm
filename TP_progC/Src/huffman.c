@@ -6,7 +6,7 @@
 #define TAILLE_MAX_COMPRESS 500 // A modifier si besoin
 
 //Texte non compressé
-uint8_t texte[]="aaaabbbccd";
+uint8_t texte[]="ddddcccbba";
 
 
 // Texte  compressé
@@ -53,4 +53,19 @@ void creerFeuille(struct noeud* arbre[256],uint32_t tab[256]){
 		}
 	}
 	nbrCaractereDifferent=n;
+}
+
+void afficherTabArbreHuffman(struct noeud* arbre[256], uint32_t taille){
+	printf("\r\n===== Tableau arbre Huffman =====\r\n");
+	for (uint32_t i =0 ; i<taille ;i++){
+		printf("[%lu] c='%c' occ=%lu code=%lu taille=%lu G=%p D=%p\r\n",
+				i,arbre[i]->c,
+				arbre[i]->occurence,
+				arbre[i]->code,
+				arbre[i]->tailleCode,
+				arbre[i]->gauche,
+				arbre[i]->droite);
+
+
+	}
 }
