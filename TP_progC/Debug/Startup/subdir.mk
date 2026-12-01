@@ -16,7 +16,7 @@ S_DEPS += \
 
 # Each subdirectory must supply rules for building sources it contributes
 Startup/%.o: ../Startup/%.s Startup/subdir.mk
-	arm-none-eabi-gcc -mcpu=cortex-m4 -g3 -DDEBUG -c -I"D:/Users/user/Documents/STM32CubeIDE/workspace/TP_progC/Drivers/CMSIS/Device/ST/STM32F4xx/Include" -I"D:/Users/user/Documents/STM32CubeIDE/workspace/TP_progC/Drivers/CMSIS/Include" -I"D:/Users/user/Documents/STM32CubeIDE/workspace/TP_progC/Inc" -x assembler-with-cpp -MMD -MP -MF"$(@:%.o=%.d)" -MT"$@" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "$@" "$<"
+	arm-none-eabi-gcc -mcpu=cortex-m4 -g3 -DDEBUG -c -I"C:/Users/user/Huffman-algorithm/TP_progC/Drivers/CMSIS/Device/ST/STM32F4xx/Include" -I"C:/Users/user/Huffman-algorithm/TP_progC/Drivers/CMSIS/Include" -I"C:/Users/user/Huffman-algorithm/TP_progC/Inc" -x assembler-with-cpp -MMD -MP -MF"$(@:%.o=%.d)" -MT"$@" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "$@" "$<"
 
 clean: clean-Startup
 

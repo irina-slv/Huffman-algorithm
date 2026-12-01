@@ -59,8 +59,8 @@ all: main-build
 main-build: TP_progC.elf secondary-outputs
 
 # Tool invocations
-TP_progC.elf TP_progC.map: $(OBJS) $(USER_OBJS) D:\Users\user\Documents\STM32CubeIDE\workspace\TP_progC\STM32F446RETX_FLASH.ld makefile objects.list $(OPTIONAL_TOOL_DEPS)
-	arm-none-eabi-gcc -o "TP_progC.elf" @"objects.list" $(USER_OBJS) $(LIBS) -mcpu=cortex-m4 -T"D:\Users\user\Documents\STM32CubeIDE\workspace\TP_progC\STM32F446RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="TP_progC.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+TP_progC.elf TP_progC.map: $(OBJS) $(USER_OBJS) C:\Users\user\Huffman-algorithm\TP_progC\STM32F446RETX_FLASH.ld makefile objects.list $(OPTIONAL_TOOL_DEPS)
+	arm-none-eabi-gcc -o "TP_progC.elf" @"objects.list" $(USER_OBJS) $(LIBS) -mcpu=cortex-m4 -T"C:\Users\user\Huffman-algorithm\TP_progC\STM32F446RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="TP_progC.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
 	@echo 'Finished building target: $@'
 	@echo ' '
 

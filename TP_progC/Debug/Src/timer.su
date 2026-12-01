@@ -1,5 +1,5 @@
-D:/Users/user/Documents/STM32CubeIDE/workspace/TP_progC/Drivers/CMSIS/Include/core_cm4.h:1816:22:__NVIC_SetPriority	16	static
-D:/Users/user/Documents/STM32CubeIDE/workspace/TP_progC/Drivers/CMSIS/Include/core_cm4.h:2022:26:SysTick_Config	16	static
+C:/Users/user/Huffman-algorithm/TP_progC/Drivers/CMSIS/Include/core_cm4.h:1816:22:__NVIC_SetPriority	16	static
+C:/Users/user/Huffman-algorithm/TP_progC/Drivers/CMSIS/Include/core_cm4.h:2022:26:SysTick_Config	16	static
 ../Src/timer.c:12:6:SYSTICK_Init	8	static
 ../Src/timer.c:20:6:SYSTICK_Delay	24	static
 ../Src/timer.c:27:10:SYSTICK_Get	4	static

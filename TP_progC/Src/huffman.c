@@ -24,7 +24,7 @@ struct noeud* arbreHuffman[256];
 
 void occurence(uint8_t* chaine, uint32_t tab[256]){
 	int cpt =0 ;
-	while (chaine[cpt] != "\0" ){
+	while (chaine[cpt] != '\0' ){
 		tab[chaine[cpt]]++;
 		cpt++;
 	}
