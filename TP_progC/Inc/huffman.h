@@ -23,3 +23,11 @@ extern uint32_t nbrCaractereDifferent;
 
 //Arbre de Huffman
 extern struct noeud* arbreHuffman[256];
+
+struct noeud{
+	uint8_t c;            //Caractère intial
+	uint32_t occurence;   //Nombre d'occurences
+	uint32_t code ;		  //Code binaire dans l'arbre
+	uint32_t tailleCode;  //Nombre de bits du code
+	struct noeud *gauche, *droite ; //Lien vers les noeuds suivants
+}
