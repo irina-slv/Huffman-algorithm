@@ -1,5 +1,7 @@
 #include <huffman.h>
 #include <stdint.h>
+#include <stdio.h>
+#include <stdlib.h>
 
 #define TAILLE_MAX_COMPRESS 500 // A modifier si besoin
 
@@ -29,4 +31,26 @@ void occurence(uint8_t* chaine, uint32_t tab[256]){
 		cpt++;
 	}
 	nbrCaractereTotal = cpt ;
+}
+
+void creerFeuille(struct noeud* arbre[256],uint32_t tab[256]){
+	uint32_t n = 0 ;
+	for (uint32_t i=0; i<256;i++){
+		if (tab[i] != 0){
+			struct noeud* feuille = malloc(sizeof(struct noeud));
+
+			if(feuille == NULL){printf ("Erreur malloc PD\n") ;return ;}
+
+			feuille->c=(uint8_t)i;
+			feuille->occurence=tab[i];
+			feuille->code=0  ;
+			feuille->tailleCode=0;
+			feuille->gauche=NULL ;
+			feuille->droite=NULL ;
+
+			arbre[n]=feuille ;
+			n++;
+		}
+	}
+	nbrCaractereDifferent=n;
 }
