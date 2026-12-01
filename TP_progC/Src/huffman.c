@@ -39,7 +39,7 @@ void creerFeuille(struct noeud* arbre[256],uint32_t tab[256]){
 		if (tab[i] != 0){
 			struct noeud* feuille = malloc(sizeof(struct noeud));
 
-			if(feuille == NULL){printf ("Erreur malloc PD\n") ;return ;}
+			if(feuille == NULL){printf ("Erreur malloc \r\n") ;return ;}
 
 			feuille->c=(uint8_t)i;
 			feuille->occurence=tab[i];

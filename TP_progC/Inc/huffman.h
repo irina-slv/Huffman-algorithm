@@ -2,9 +2,17 @@
 #include <stdio.h>
 #include <stdint.h>
 
+struct noeud{
+	uint8_t c;            //Caractère intial
+	uint32_t occurence;   //Nombre d'occurences
+	uint32_t code ;		  //Code binaire dans l'arbre
+	uint32_t tailleCode;  //Nombre de bits du code
+	struct noeud *gauche, *droite ; //Lien vers les noeuds suivants
+};
+
 void occurence(uint8_t* chaine, uint32_t tab[256]);
 void creerFeuille(struct noeud* arbre[256],uint32_t tab[256]);
-void affichertab(uint32_t taille, struct noeud* arbre[256]);
+//void affichertab(uint32_t taille, struct noeud* arbre[256]);
 
 #define TAILLE_MAX_COMPRESS 500 // A modifier si besoin
 
@@ -26,10 +34,4 @@ extern uint32_t nbrCaractereDifferent;
 //Arbre de Huffman
 extern struct noeud* arbreHuffman[256];
 
-struct noeud{
-	uint8_t c;            //Caractère intial
-	uint32_t occurence;   //Nombre d'occurences
-	uint32_t code ;		  //Code binaire dans l'arbre
-	uint32_t tailleCode;  //Nombre de bits du code
-	struct noeud *gauche, *droite ; //Lien vers les noeuds suivants
-};
+

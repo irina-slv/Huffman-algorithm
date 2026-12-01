@@ -22,4 +22,5 @@ int main(void)
 			printf("'%c' : %lu\r\n", (char)i, tabCaractere[i]);
 		}
 	}
+	creerFeuille(arbreHuffman, tabCaractere);
 }
