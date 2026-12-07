@@ -6,7 +6,7 @@
 #define TAILLE_MAX_COMPRESS 500 // A modifier si besoin
 
 //Texte non compressé
-uint8_t texte[]="aaaabbbccd";
+uint8_t texte[]="ddddcccbbbbbbba";
 
 
 // Texte  compressé
