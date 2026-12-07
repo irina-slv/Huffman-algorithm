@@ -6,7 +6,7 @@
 #define TAILLE_MAX_COMPRESS 500 // A modifier si besoin
 
 //Texte non compressé
-uint8_t texte[]="ddddcccbbbbbbba";
+uint8_t texte[]="aaaabbbccd";
 
 
 // Texte  compressé
@@ -111,10 +111,10 @@ void creerNoeud(struct noeud* arbre[256], uint32_t taille){
 
 void parcourirArbre(struct noeud* ptrNoeud){
 	if (ptrNoeud -> droite==NULL && ptrNoeud -> gauche==NULL){
-		printf("Je suis une feuille \r\n");
+		printf("Je suis une feuille '%c' (%lu) \r\n", ptrNoeud->c, ptrNoeud->occurence);
 	}
 	else{
-		printf("Je suis un noeud\r\n");
+		printf("Je suis un noeud (%lu) \r\n",ptrNoeud->occurence );
 		parcourirArbre(ptrNoeud->droite);
 		parcourirArbre(ptrNoeud->gauche);
 	}
