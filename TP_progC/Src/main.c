@@ -17,7 +17,9 @@ int main(void)
 	SYSTICK_Init();
 
 	occurence(texte, tabCaractere);
+	printf("\r\n=======================\r\n");
 	printf("\r\n===== Occurrences =====\r\n");
+	printf("\r\n=======================\r\n");
 	for (uint32_t i=0; i<256;i++){
 		if (tabCaractere[i] != 0){
 			printf("'%c' : %lu\r\n", (char)i, tabCaractere[i]);

@@ -56,9 +56,11 @@ void creerFeuille(struct noeud* arbre[256],uint32_t tab[256]){
 }
 
 void afficherTabArbreHuffman(struct noeud* arbre[256], uint32_t taille){
+	printf("\r\n=================================\r\n");
 	printf("\r\n===== Tableau arbre Huffman =====\r\n");
+	printf("\r\n=================================\r\n\n");
 	for (uint32_t i =0 ; i<taille ;i++){
-		printf("[%lu] c='%c' occ=%lu code=%lu taille=%lu G=%p D=%p\r\n",
+		printf("[%lu] c='%c' occ=%lu code=%lu taille=%lu G=%p D=%p\r\n\n",
 				i,
 				arbre[i]->c,
 				arbre[i]->occurence,
