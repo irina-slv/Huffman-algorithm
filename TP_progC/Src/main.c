@@ -30,5 +30,6 @@ int main(void)
 	triArbre(arbreHuffman,nbrCaractereDifferent);
 	afficherTabArbreHuffman(arbreHuffman, nbrCaractereDifferent);
 	creerNoeud(arbreHuffman, nbrCaractereDifferent);
+	parcourirArbre(racine);
 
 }
