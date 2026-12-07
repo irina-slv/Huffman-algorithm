@@ -25,5 +25,8 @@ int main(void)
 	}
 	printf("\r\n===== Fin des occurrences =====\r\n");
 	creerFeuille(arbreHuffman, tabCaractere);
+	triArbre(arbreHuffman,nbrCaractereDifferent);
 	afficherTabArbreHuffman(arbreHuffman, nbrCaractereDifferent);
+	creerNoeud(arbreHuffman, nbrCaractereDifferent);
+
 }

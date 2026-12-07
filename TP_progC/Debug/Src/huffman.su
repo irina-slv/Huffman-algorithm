@@ -2,3 +2,4 @@
 ../Src/huffman.c:36:6:creerFeuille	32	static
 ../Src/huffman.c:58:6:afficherTabArbreHuffman	56	static
 ../Src/huffman.c:75:6:triArbre	32	static
+../Src/huffman.c:92:6:creerNoeud	24	static

@@ -6,7 +6,7 @@
 #define TAILLE_MAX_COMPRESS 500 // A modifier si besoin
 
 //Texte non compressé
-uint8_t texte[]="ddddcccbba";
+uint8_t texte[]="ddddcccbbbbbbba";
 
 
 // Texte  compressé
@@ -84,4 +84,25 @@ void triArbre(struct noeud* arbre[256], uint32_t taille){
 			}
 		}
 	}
+}
+
+//Racine de l'arbe
+struct noeud* racine = NULL;
+
+void creerNoeud(struct noeud* arbre[256], uint32_t taille){
+	while (taille>1){
+		triArbre(arbre,taille);
+		struct noeud* nouveau = malloc(sizeof(struct noeud));
+		nouveau->c='!';
+		nouveau -> occurence = arbre[0]->occurence+arbre[1]->occurence;
+		nouveau -> code = 0;
+		nouveau -> gauche = arbre[0];
+		nouveau -> droite = arbre[1];
+		arbre[0]=nouveau;
+		arbre[1]= arbre[taille-1];
+		taille--;
+		afficherTabArbreHuffman(arbre,taille);
+
+	}
+	racine = arbre[0];
 }
