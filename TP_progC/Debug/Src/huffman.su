@@ -1,6 +1,0 @@
-../Src/huffman.c:27:6:occurence	24	static
-../Src/huffman.c:36:6:creerFeuille	32	static
-../Src/huffman.c:58:6:afficherTabArbreHuffman	56	static
-../Src/huffman.c:77:6:triArbre	32	static
-../Src/huffman.c:94:6:creerNoeud	24	static
-../Src/huffman.c:112:6:parcourirArbre	16	static

@@ -24,6 +24,18 @@ uint32_t nbrCaractereDifferent = 0 ;
 //Arbre de Huffman
 struct noeud* arbreHuffman[256];
 
+void afficher_binaire_int(uint32_t n) {
+    int nb_bits = sizeof(n) * 8;
+    for (int i = nb_bits - 1; i >= 0; i--) {
+        printf("%ld", (n >> i) & 1);
+        if (i % 4 == 0 && i != 0) {
+            printf(" "); // Espace tous les 4 bits pour la lecture
+        }
+    }
+    printf("\n");
+}
+
+
 void occurence(uint8_t* chaine, uint32_t tab[256]){
 	int cpt =0 ;
 	while (chaine[cpt] != '\0' ){
@@ -119,4 +131,16 @@ void parcourirArbre(struct noeud* ptrNoeud){
 		parcourirArbre(ptrNoeud->gauche);
 	}
 
+}
+
+void creerCode(struct noeud* ptrNoeud,uint32_t code, uint32_t taille){
+	if(ptrNoeud -> droite==NULL && ptrNoeud -> gauche==NULL){
+	   ptrNoeud -> tailleCode=taille;
+	   ptrNoeud ->code=afficher_binaire_int(ptrNoeud->code);
+	   printf("%c \t code : %ld \t taille : %ld \r\n", ptrNoeud ->c, ptrNoeud->code, ptrNoeud->tailleCode);
+	}
+	else{
+		creerCode (ptrNoeud -> droite, code<<1,taille+1);
+		creerCode (ptrNoeud -> gauche, (code<<1)+1,taille+1);
+	}
 }

@@ -25,11 +25,16 @@ int main(void)
 			printf("'%c' : %lu\r\n", (char)i, tabCaractere[i]);
 		}
 	}
-	printf("\r\n===== Fin des occurrences =====\r\n");
+	printf("\r\n===== CREATION DES FEUILLES =====\r\n");
 	creerFeuille(arbreHuffman, tabCaractere);
+	printf("\r\n===== TRI =====\r\n");
 	triArbre(arbreHuffman,nbrCaractereDifferent);
 	afficherTabArbreHuffman(arbreHuffman, nbrCaractereDifferent);
+	printf("\r\n===== CREATION DES NOEUDS =====\r\n");
 	creerNoeud(arbreHuffman, nbrCaractereDifferent);
+	printf("\r\n===== PARCOURS =====\r\n");
 	parcourirArbre(racine);
+	printf("\r\n===== CODAGE =====\r\n");
+	creerCode(racine,0, 0);
 
 }
