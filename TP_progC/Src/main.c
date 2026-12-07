@@ -15,11 +15,11 @@ int main(void)
 	GPIO_Init();
 	USART2_Init();
 	SYSTICK_Init();
-
-	occurence(texte, tabCaractere);
-	printf("\r\n=======================\r\n");
+	printf("\r\n=================================\r\n\n");
+	printf("\r\n===== PROJET HUFFMAN =====\r\n");
+	printf("\r\n=================================\r\n\n");
 	printf("\r\n===== Occurrences =====\r\n");
-	printf("\r\n=======================\r\n");
+	occurence(texte, tabCaractere);
 	for (uint32_t i=0; i<256;i++){
 		if (tabCaractere[i] != 0){
 			printf("'%c' : %lu\r\n", (char)i, tabCaractere[i]);

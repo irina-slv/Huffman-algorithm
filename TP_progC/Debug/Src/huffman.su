@@ -1,0 +1,8 @@
+../Src/huffman.c:27:6:afficher_binaire_int	24	static
+../Src/huffman.c:33:6:occurence	24	static
+../Src/huffman.c:42:6:creerFeuille	32	static
+../Src/huffman.c:64:6:afficherTabArbreHuffman	56	static
+../Src/huffman.c:80:6:triArbre	32	static
+../Src/huffman.c:97:6:creerNoeud	24	static
+../Src/huffman.c:115:6:parcourirArbre	16	static
+../Src/huffman.c:127:6:creerCode	24	static

@@ -1,0 +1,8 @@
+../Src/huffman.c:27:6:afficher_binaire_int	2
+../Src/huffman.c:33:6:occurence	2
+../Src/huffman.c:42:6:creerFeuille	4
+../Src/huffman.c:64:6:afficherTabArbreHuffman	2
+../Src/huffman.c:80:6:triArbre	4
+../Src/huffman.c:97:6:creerNoeud	2
+../Src/huffman.c:115:6:parcourirArbre	3
+../Src/huffman.c:127:6:creerCode	3

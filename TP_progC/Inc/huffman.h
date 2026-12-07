@@ -18,7 +18,7 @@ void triArbre(struct noeud* arbre[256], uint32_t taille);
 void creerNoeud(struct noeud* arbre[256], uint32_t taille);
 void parcourirArbre(struct noeud* ptrNoeud);
 void creerCode(struct noeud* ptrNoeud,uint32_t code, uint32_t taille);
-void afficher_binaire_int(uint8_t n);
+void afficher_binaire_int(uint32_t code,uint32_t taille);
 
 #define TAILLE_MAX_COMPRESS 500 // A modifier si besoin
 

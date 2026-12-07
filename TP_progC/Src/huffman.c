@@ -24,17 +24,11 @@ uint32_t nbrCaractereDifferent = 0 ;
 //Arbre de Huffman
 struct noeud* arbreHuffman[256];
 
-void afficher_binaire_int(uint32_t n) {
-    int nb_bits = sizeof(n) * 8;
-    for (int i = nb_bits - 1; i >= 0; i--) {
-        printf("%ld", (n >> i) & 1);
-        if (i % 4 == 0 && i != 0) {
-            printf(" "); // Espace tous les 4 bits pour la lecture
-        }
+void afficher_binaire_int(uint32_t code, uint32_t taille) {
+    for (int32_t i = (int32_t)taille -1 ; i>=0; i--){
+    	printf("%lu", (code>>i) &1);
     }
-    printf("\n");
 }
-
 
 void occurence(uint8_t* chaine, uint32_t tab[256]){
 	int cpt =0 ;
@@ -68,9 +62,7 @@ void creerFeuille(struct noeud* arbre[256],uint32_t tab[256]){
 }
 
 void afficherTabArbreHuffman(struct noeud* arbre[256], uint32_t taille){
-	printf("\r\n=================================\r\n");
 	printf("\r\n===== Tableau arbre Huffman =====\r\n");
-	printf("\r\n=================================\r\n\n");
 	for (uint32_t i =0 ; i<taille ;i++){
 		printf("[%lu] c='%c' occ=%lu code=%lu taille=%lu G=%p D=%p\r\n\n",
 				i,
@@ -83,7 +75,6 @@ void afficherTabArbreHuffman(struct noeud* arbre[256], uint32_t taille){
 
 
 	}
-	printf("\r\n=====  Fin Tableau arbre Huffman =====\r\n");
 }
 
 void triArbre(struct noeud* arbre[256], uint32_t taille){
@@ -136,8 +127,10 @@ void parcourirArbre(struct noeud* ptrNoeud){
 void creerCode(struct noeud* ptrNoeud,uint32_t code, uint32_t taille){
 	if(ptrNoeud -> droite==NULL && ptrNoeud -> gauche==NULL){
 	   ptrNoeud -> tailleCode=taille;
-	   ptrNoeud ->code=afficher_binaire_int(ptrNoeud->code);
-	   printf("%c \t code : %ld \t taille : %ld \r\n", ptrNoeud ->c, ptrNoeud->code, ptrNoeud->tailleCode);
+	   ptrNoeud -> code=code;
+	   printf("'%c' \t code :", ptrNoeud ->c);
+	   afficher_binaire_int(ptrNoeud->code, ptrNoeud->tailleCode);
+	   printf("\t taille : %ld \r\n",  ptrNoeud->tailleCode);
 	}
 	else{
 		creerCode (ptrNoeud -> droite, code<<1,taille+1);
