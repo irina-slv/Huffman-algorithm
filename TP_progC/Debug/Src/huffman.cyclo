@@ -1,1 +1,3 @@
-../Src/huffman.c:25:6:occurence	2
+../Src/huffman.c:27:6:occurence	2
+../Src/huffman.c:36:6:creerFeuille	4
+../Src/huffman.c:58:6:afficherTabArbreHuffman	2

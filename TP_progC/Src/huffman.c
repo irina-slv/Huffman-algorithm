@@ -59,7 +59,8 @@ void afficherTabArbreHuffman(struct noeud* arbre[256], uint32_t taille){
 	printf("\r\n===== Tableau arbre Huffman =====\r\n");
 	for (uint32_t i =0 ; i<taille ;i++){
 		printf("[%lu] c='%c' occ=%lu code=%lu taille=%lu G=%p D=%p\r\n",
-				i,arbre[i]->c,
+				i,
+				arbre[i]->c,
 				arbre[i]->occurence,
 				arbre[i]->code,
 				arbre[i]->tailleCode,
@@ -68,4 +69,5 @@ void afficherTabArbreHuffman(struct noeud* arbre[256], uint32_t taille){
 
 
 	}
+	printf("\r\n=====  Fin Tableau arbre Huffman =====\r\n");
 }
